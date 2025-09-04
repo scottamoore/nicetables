@@ -1,0 +1,27 @@
+Package: nicetables
+Title: Create Beautiful, Formatted Tables with Optional Totals
+Version: 0.1.0
+Authors@R: 
+    person("Scott", "Moore", , "smoore9@furman.edu", role = c("aut", "cre"))
+Author: Scott Moore <smoore9@furman.edu> [aut, cre]
+Maintainer: Scott Moore <smoore9@furman.edu>
+Description: Provides a simple and flexible function to create beautifully 
+    formatted tables for both HTML and LaTeX output. The package automatically 
+    handles styling and allows for easy addition of totals rows with 
+    customizable formatting options.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends: R (>= 4.1.0)
+Imports: 
+    dplyr,
+    knitr,
+    kableExtra,
+    scales
+Suggests: 
+    testthat (>= 3.0.0),
+    rmarkdown
+Config/testthat/edition: 3
+URL: https://github.com/yourusername/nicetables
+BugReports: https://github.com/yourusername/nicetables/issues

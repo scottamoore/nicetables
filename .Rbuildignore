@@ -1,0 +1,17 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^README\.Rmd$
+^LICENSE\.md$
+^\.github$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^\.travis\.yml$
+^appveyor\.yml$
+^codecov\.yml$
+^\.\.Rcheck$
+^\.gitignore$
+^demo\.R$
+^INSTALL\.md$
+^R/\.Rhistory$
+^\.Rproj\.user$
